@@ -1,0 +1,29 @@
+2025/10/09-18:19:23.298 6cd8 Reusing MANIFEST C:\Users\Juanr\OneDrive\Escritorio\bot gex\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/09-18:19:23.299 6cd8 Recovering log #87
+2025/10/09-18:19:23.318 6cd8 Reusing old log C:\Users\Juanr\OneDrive\Escritorio\bot gex\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000087.log 
+2025/10/09-18:19:23.318 6cd8 Delete type=2 #84
+2025/10/09-18:19:23.318 6cd8 Delete type=2 #85
+2025/10/09-18:19:23.318 6cd8 Delete type=2 #88
+2025/10/09-18:19:24.860 63a4 Level-0 table #93: started
+2025/10/09-18:19:24.868 63a4 Level-0 table #93: 208546 bytes OK
+2025/10/09-18:19:24.870 63a4 Delete type=0 #87
+2025/10/09-18:19:24.872 63a4 Manual compaction at level-0 from '\x00#\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00$\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/09-18:19:26.356 6cd8 Compacting 1@1 + 2@2 files
+2025/10/09-18:19:26.451 6cd8 Generated table #94@1: 47157 keys, 2209450 bytes
+2025/10/09-18:19:26.484 6cd8 Generated table #95@1: 22283 keys, 618902 bytes
+2025/10/09-18:19:26.484 6cd8 Compacted 1@1 + 2@2 files => 2828352 bytes
+2025/10/09-18:19:26.486 6cd8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/10/09-18:19:26.487 6cd8 Delete type=2 #89
+2025/10/09-18:19:26.487 6cd8 Delete type=2 #90
+2025/10/09-18:19:26.487 6cd8 Delete type=2 #93
+2025/10/09-18:23:49.478 9ec0 Level-0 table #97: started
+2025/10/09-18:23:49.508 9ec0 Level-0 table #97: 1513701 bytes OK
+2025/10/09-18:23:49.512 9ec0 Delete type=0 #92
+2025/10/09-18:23:49.879 8ac4 Compacting 1@1 + 2@2 files
+2025/10/09-18:23:49.981 8ac4 Generated table #98@1: 48729 keys, 2209292 bytes
+2025/10/09-18:23:50.030 8ac4 Generated table #99@1: 25538 keys, 844474 bytes
+2025/10/09-18:23:50.030 8ac4 Compacted 1@1 + 2@2 files => 3053766 bytes
+2025/10/09-18:23:50.032 8ac4 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/10/09-18:23:50.032 8ac4 Delete type=2 #94
+2025/10/09-18:23:50.032 8ac4 Delete type=2 #95
+2025/10/09-18:23:50.032 8ac4 Delete type=2 #97

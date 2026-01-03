@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Configurador de Bot WhatsApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 Configurador de Bot WhatsApp</h1>
+            <p>Configura alertas automáticas fácilmente</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Estado del Bot -->
+            <div class="card">
+                <h2>📊 Estado del Bot</h2>
+                <div id="estado-bot" class="status">
+                    <div class="status-indicator" id="status-indicator"></div>
+                    <span id="status-text">Desconectado</span>
+                </div>
+                <button id="btn-iniciar" class="btn btn-primary">🚀 Iniciar Bot</button>
+            </div>
+
+            <!-- Código QR -->
+            <div class="card" id="qr-card" style="display: none;">
+                <h2>📱 Código QR</h2>
+                <div id="qr-container">
+                    <img id="qr-image" src="" alt="Código QR">
+                </div>
+                <p>Escanea este código con WhatsApp</p>
+            </div>
+
+            <!-- Configuración -->
+            <div class="card">
+                <h2>⚙️ Configuración de Alerta</h2>
+                <form id="config-form">
+                    <div class="form-group">
+                        <label for="grupo-id">ID del Grupo:</label>
+                        <input type="text" id="grupo-id" placeholder="Ej: 120363123456789012@g.us" required>
+                        <div style="display: flex; gap: 10px; margin-top: 10px;">
+                            <button type="button" id="btn-obtener-chats" class="btn btn-secondary">📋 Obtener Grupos</button>
+                            <button type="button" id="btn-detectar-auto" class="btn btn-secondary">🔍 Detectar Automáticamente</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje-alerta">Mensaje de Alerta:</label>
+                        <textarea id="mensaje-alerta" rows="3" placeholder="🚨 ALERTA: Juan no hizo sus actividades 🚨"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tiempo-minutos">Tiempo (minutos):</label>
+                        <input type="number" id="tiempo-minutos" value="4" min="1" max="60">
+                    </div>
+
+                    <button type="submit" class="btn btn-success">💾 Guardar Configuración</button>
+                </form>
+            </div>
+
+            <!-- Lista de Grupos -->
+            <div class="card" id="grupos-card" style="display: none;">
+                <h2>📋 Grupos Disponibles</h2>
+                <div id="grupos-list"></div>
+            </div>
+
+            <!-- Programar Alerta -->
+            <div class="card">
+                <h2>🚨 Programar Alerta</h2>
+                <div id="alerta-info">
+                    <p>Configura el bot y el grupo antes de programar la alerta</p>
+                </div>
+                <button id="btn-programar" class="btn btn-warning" disabled>⏰ Programar Alerta</button>
+            </div>
+
+            <!-- Log de Actividad -->
+            <div class="card">
+                <h2>📝 Log de Actividad</h2>
+                <div id="log-container">
+                    <div class="log-entry">Sistema iniciado</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+2025/10/09-18:26:47.192 61b0 Reusing MANIFEST C:\Users\Juanr\OneDrive\Escritorio\bot gex\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/09-18:26:47.192 61b0 Recovering log #96
+2025/10/09-18:26:47.213 61b0 Reusing old log C:\Users\Juanr\OneDrive\Escritorio\bot gex\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000096.log 
+2025/10/09-18:26:48.671 4afc Level-0 table #102: started
+2025/10/09-18:26:48.692 4afc Level-0 table #102: 428546 bytes OK
+2025/10/09-18:26:48.694 4afc Delete type=0 #96
+2025/10/09-18:26:48.695 4afc Manual compaction at level-0 from '\x00$\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00%\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/09-18:26:50.239 7920 Compacting 1@1 + 2@2 files
+2025/10/09-18:26:50.299 7920 Generated table #103@1: 49685 keys, 2212792 bytes
+2025/10/09-18:26:50.336 7920 Generated table #104@1: 25911 keys, 888815 bytes
+2025/10/09-18:26:50.336 7920 Compacted 1@1 + 2@2 files => 3101607 bytes
+2025/10/09-18:26:50.338 7920 compacted to: files[ 0 0 2 0 0 0 0 ]
